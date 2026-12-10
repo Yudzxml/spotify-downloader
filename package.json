@@ -1,0 +1,28 @@
+{
+  "name": "yudzxml-spotify-downloader",
+  "version": "1.0.0",
+  "description": "Spotify track downloader API & web UI with multi-format audio support (MP3, M4A, OGG, Opus, WAV, FLAC) powered by yt-dlp",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/test.mjs",
+    "smoke": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "spotify",
+    "downloader",
+    "ytdlp",
+    "mp3",
+    "music",
+    "converter"
+  ],
+  "author": "Yudzxml",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
