@@ -1,6 +1,6 @@
 <div align="center">
 
-# Yudzxml Spotify Downloader
+# Spotify Downloader
 
 **Download musik dari Spotify dalam 8 format audio — MP3 (320/192/128 kbps), M4A, OGG Vorbis, Opus, WAV, dan FLAC — lengkap dengan REST API dan web UI yang bersih.**
 
